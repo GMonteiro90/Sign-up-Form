@@ -1,0 +1,8 @@
+@font-face {
+    font-family: myFont;
+    src: url(Norse-Bold.otf);
+}
+
+.side-image{
+    background-image: url(photo-1528459801416-a9e53bbf4e17.avif);
+}
