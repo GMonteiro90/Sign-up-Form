@@ -1,62 +1,71 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Sign-Up Form</title>
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <div class="main-container">
-      <div class="side-image">
-        <p>
-          Photo by
-          <a
-            href="https://unsplash.com/photos/an-abstract-painting-with-orange-and-blue-colors-0ZPSX_mQ3xI"
-            >Annie Spratt</a
-          >
-          on <a href="https://unsplash.com/">Unsplash</a>
-        </p>
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign-Up Form</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div class="main-container">
+    <div class="side-image">
+      <div class="logo-container">
+        <img class="logo" src="odin-lined.png" alt="logo odin">
+        <p class="odin-text">ODIN</p>
       </div>
-      <div class="text">
+      <p>
+        Photo by
+        <a href="https://unsplash.com/photos/an-abstract-painting-with-orange-and-blue-colors-0ZPSX_mQ3xI">Annie
+          Spratt</a>
+        on <a href="https://unsplash.com/">Unsplash</a>
+      </p>
+    </div>
+    <div class="form-div">
+      <p>
         This is not a real online service! You know you need something like this
         in your life to help you realize your deepest dreams. Sign up
-        <em>now</em> to get started. You <em>know</em> you want to.
-      </div>
+        <em>now</em> to get started. <br><br> You <em>know</em> you want to.
+      </p>
       <div class="form">
         <h3 class="formTitle">Let's do this!</h3>
         <form action="dummy" method="post">
-          <label for="first_name">FIRST NAME</label>
-          <input
-            type="text"
-            id="first_name"
-            name="first_name"
-            placeholder="John"
-            required
-          />
-          <label for="last_name">LAST NAME</label>
-          <input
-            type="text"
-            name="last_name"
-            id="last_name"
-            placeholder="EldenRing"
-            required
-          />
-          <label for="email">EMAIL</label>
-          <input type="email" id="email" name="email" required />
-          <label for="phone">PHONE NUMBER</label>
-          <input type="tel" name="phone" id="phone" required />
-          <label for="password">PASSWORD</label>
-          <input type="password" name="password" id="password" required />
-          <label for="confirm_password">CONFIRM PASSWORD</label>
-          <input type="text" name="password" id="password" required />
+          <div>
+            <label for="first_name">FIRST NAME</label>
+            <input type="text" id="first_name" name="first_name" required />
+          </div>
+          <div>
+            <label for="last_name">LAST NAME</label>
+            <input type="text" name="last_name" id="last_name" required />
+          </div>
+          <div>
+            <label for="email">EMAIL</label>
+            <input type="email" id="email" name="email" required />
+          </div>
+          <div>
+            <label for="phone">PHONE NUMBER</label>
+            <input type="tel" name="phone" id="phone" required />
+          </div>
+          <div>
+            <label for="password">PASSWORD</label>
+            <input type="password" name="password" id="password" required />
+          </div>
+          <div>
+            <label for="confirm-password">CONFIRM PASSWORD</label>
+            <input type="password" name="confirm-password" id="confirm-password" required />
+          </div>
+        
+      </div>
+
+      <div class="account">
+        <button class="button" type="submit">Create Account</button>
+        <p>Already have an account?</p>
+        <a href="index.html">Log in</a>
         </form>
       </div>
     </div>
-    <div class="account">
-      <button>Create Account</button>
-      <p>Already have an account?</p>
-      <a href="#">Log in</a>
-    </div>
-  </body>
+  </div>
+</body>
+
 </html>
